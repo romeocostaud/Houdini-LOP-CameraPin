@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shelfDocument>
+  <toolshelf name="camerapin_shelf" label="Camera Pin">
+    <memberTool name="camerapin_window"/>
+    <memberTool name="camerapin_selected"/>
+  </toolshelf>
+
+  <tool name="camerapin_window" label="Pin Cameras" icon="$CAMERAPIN/icons/cameraPin.svg">
+    <helpText><![CDATA[List the cameras in the selected LOP nodes and keep the ones you pick in the viewport camera list, without wiring them in.]]></helpText>
+    <script scriptType="python"><![CDATA[from camerapin import window
+window.open_window()]]></script>
+  </tool>
+
+  <tool name="camerapin_selected" label="Pin Selected Cameras" icon="$CAMERAPIN/icons/cameraPin.svg">
+    <helpText><![CDATA[Pin every camera found in the selected LOP nodes to the viewport camera list, in one click.]]></helpText>
+    <script scriptType="python"><![CDATA[from camerapin import core
+done, found = core.pin_selected_nodes()
+hou.ui.setStatusMessage("Camera Pin: %d new, %d camera%s found in the selected nodes." % (done, found, "" if found == 1 else "s"))]]></script>
+  </tool>
+</shelfDocument>

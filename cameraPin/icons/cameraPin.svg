@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.6" stop-color="#d9dfe6"/>
+      <stop offset="1" stop-color="#8f9ba8"/>
+    </linearGradient>
+    <radialGradient id="pinHead" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffb08a"/>
+      <stop offset="0.55" stop-color="#f06a3a"/>
+      <stop offset="1" stop-color="#c2431d"/>
+    </radialGradient>
+    <path id="shape" d="M13 25.5 C13 23.6 14.6 22 16.5 22 L22 22 L24 18.5 C24.4 17.8 25.1 17.4 25.9 17.4 L34.1 17.4 C34.9 17.4 35.6 17.8 36 18.5 L38 22 L49.5 22 C51.4 22 53 23.6 53 25.5 L53 47.5 C53 49.4 51.4 51 49.5 51 L16.5 51 C14.6 51 13 49.4 13 47.5 Z"/>
+  </defs>
+  <use href="#shape" transform="translate(-7 3)" fill="#c8d0d8" fill-opacity="0.28"
+       stroke="#c8d0d8" stroke-opacity="0.45" stroke-width="1.6" stroke-dasharray="3 2.4"/>
+  <use href="#shape" fill="url(#body)" stroke="#262b31" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M17 27 L21 27" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.95"/>
+  <circle cx="31" cy="36.5" r="9.6" fill="#262b31"/>
+  <circle cx="31" cy="36.5" r="6" fill="#4a5560"/>
+  <circle cx="28.6" cy="34.2" r="2" fill="#ffffff" fill-opacity="0.9"/>
+  <path d="M47.5 21.5 L47.5 31" stroke="#262b31" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="47.5" cy="14" r="7" fill="url(#pinHead)" stroke="#262b31" stroke-width="2.4"/>
+  <circle cx="45.2" cy="11.8" r="1.9" fill="#ffffff" fill-opacity="0.85"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+    "env": [
+        { "CAMERAPIN": "$HOUDINI_PACKAGE_PATH/cameraPin" },
+        { "PYTHONPATH": { "value": "$CAMERAPIN/python", "method": "prepend" } }
+    ],
+    "path": "$CAMERAPIN"
+}
